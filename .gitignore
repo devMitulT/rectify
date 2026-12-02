@@ -21,6 +21,8 @@ apps/mobile/ios/
 # Signing secrets / env
 *.keystore
 *.jks
+.env
+.env.local
 .env.*.local
 
 # OS / editor
@@ -32,4 +34,3 @@ Thumbs.db
 
 # Local tool/session config (machine-specific)
 .claude/
-config.bat
